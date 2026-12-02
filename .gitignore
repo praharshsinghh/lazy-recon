@@ -1,0 +1,9 @@
+# scan output — engagement data, never publish
+reports/
+reconx_reports/
+*.log
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
